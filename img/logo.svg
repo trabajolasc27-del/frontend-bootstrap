@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <defs>
+    <radialGradient id="a" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffdd66"/>
+      <stop offset="55%" stop-color="#ffb800"/>
+      <stop offset="100%" stop-color="#5a3a00"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" rx="110" fill="#0b0b0d"/>
+  <circle cx="240" cy="220" r="120" fill="url(#a)" opacity=".95"/>
+  <circle cx="185" cy="176" r="10" fill="#0b0b0d"/>
+  <circle cx="262" cy="158" r="8" fill="#0b0b0d"/>
+  <circle cx="302" cy="220" r="12" fill="#0b0b0d"/>
+  <path d="M145 325 C205 285 275 285 335 325" stroke="#ffb800" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <text x="240" y="415" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#fff" font-weight="800">MiraLani</text>
+</svg>

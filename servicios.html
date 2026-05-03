@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>MiraLani | Servicios</title>
+</head>
+<body>
+  <main class="ml-page d-flex align-items-center py-5">
+    <div class="container ml-phone">
+      <section class="ml-card p-4 p-md-5">
+        <div class="text-center mb-4">
+          <img src="img/logo.svg" alt="Logo MiraLani" width="70" height="70" class="rounded-4 mb-3">
+          <h1 class="h3 fw-bold">¿Qué servicios tienes?</h1>
+          <p class="ml-muted">Selecciona las plataformas que usas para mejorar tus recomendaciones.</p>
+        </div>
+
+        <div class="progress mb-4" role="progressbar" aria-label="Progreso de registro" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 50%">Paso 2 de 4</div>
+        </div>
+
+        <form action="perfil.html">
+          <div class="row g-3">
+            <div class="col-4">
+              <label class="service-option w-100">
+                <input type="checkbox" checked>
+                <div class="service-box">
+                  <div>
+                    <div class="service-icon">N</div>
+                    <small>Netflix</small>
+                  </div>
+                </div>
+              </label>
+            </div>
+            <div class="col-4">
+              <label class="service-option w-100">
+                <input type="checkbox">
+                <div class="service-box">
+                  <div>
+                    <div class="service-icon">P</div>
+                    <small>Prime</small>
+                  </div>
+                </div>
+              </label>
+            </div>
+            <div class="col-4">
+              <label class="service-option w-100">
+                <input type="checkbox" checked>
+                <div class="service-box">
+                  <div>
+                    <div class="service-icon">D+</div>
+                    <small>Disney+</small>
+                  </div>
+                </div>
+              </label>
+            </div>
+            <div class="col-4">
+              <label class="service-option w-100">
+                <input type="checkbox">
+                <div class="service-box">
+                  <div>
+                    <div class="service-icon">H</div>
+                    <small>HBO</small>
+                  </div>
+                </div>
+              </label>
+            </div>
+            <div class="col-4">
+              <label class="service-option w-100">
+                <input type="checkbox">
+                <div class="service-box">
+                  <div>
+                    <div class="service-icon">S</div>
+                    <small>Star+</small>
+                  </div>
+                </div>
+              </label>
+            </div>
+            <div class="col-4">
+              <label class="service-option w-100">
+                <input type="checkbox">
+                <div class="service-box">
+                  <div>
+                    <div class="service-icon">A</div>
+                    <small>Apple TV</small>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="d-grid gap-2 mt-4">
+            <button class="btn btn-gold btn-lg">Guardar configuración</button>
+            <a href="index.html" class="btn btn-outline-light rounded-pill">Regresar</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

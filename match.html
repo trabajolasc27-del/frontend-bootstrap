@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>MiraLani | Match</title>
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top ml-navbar">
+    <div class="container ml-shell">
+      <a class="navbar-brand ml-brand d-flex align-items-center gap-2" href="home.html">
+        <img src="img/logo.svg" class="ml-logo-sm" alt="Logo MiraLani">
+        MiraLani
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active text-warning" href="home.html">Inicio</a></li><li class="nav-item"><a class="nav-link " href="busqueda.html">Buscar</a></li><li class="nav-item"><a class="nav-link " href="apartado.html">Mi lista</a></li><li class="nav-item"><a class="nav-link " href="ruleta.html">Ruleta</a></li><li class="nav-item"><a class="nav-link " href="perfil.html">Perfil</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="menuPrincipal">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title ml-brand">MiraLani</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="list-group list-group-flush">
+        <a class="list-group-item list-group-item-action bg-transparent text-white border-secondary" href="home.html">Inicio</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white border-secondary" href="busqueda.html">Buscar</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white border-secondary" href="apartado.html">Mi lista</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white border-secondary" href="ruleta.html">Ruleta</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white border-secondary" href="match.html">Match</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white border-secondary" href="perfil.html">Perfil</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="ml-page py-4">
+    <div class="container ml-shell">
+      <div class="text-center mb-4">
+        <span class="badge badge-red-soft rounded-pill mb-3">Recomendación instantánea</span>
+        <h1 class="display-5 ml-title">Match de película</h1>
+        <p class="ml-muted">Acepta o descarta la recomendación según tus gustos.</p>
+      </div>
+
+      <section class="match-card">
+        <img src="img/poster-inception.svg" class="ml-poster" alt="Póster Inception">
+        <div class="p-3">
+          <div class="d-flex justify-content-between align-items-start mb-2">
+            <div>
+              <h2 class="h3 fw-bold mb-1">Inception</h2>
+              <p class="small ml-muted mb-0">Acción · Ciencia ficción</p>
+            </div>
+            <span class="rating">★ 4.7</span>
+          </div>
+          <p class="ml-muted">Un thriller visual recomendado por tus preferencias de acción, suspenso y ciencia ficción.</p>
+          <div class="match-actions d-flex justify-content-center gap-4 mt-3">
+            <button class="btn btn-outline-danger" onclick="matchAction('no')">✕</button>
+            <button class="btn btn-gold" onclick="matchAction('yes')">✓</button>
+          </div>
+          <div id="matchAlert" class="alert alert-warning mt-3 mb-0">
+            Decide si esta película coincide con tus gustos.
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <nav class="bottom-nav d-flex justify-content-around">
+    <a class="active" href="home.html"><span>🏠</span>Home</a><a class="" href="busqueda.html"><span>🔎</span>Buscar</a><a class="" href="apartado.html"><span>🎞️</span>Lista</a><a class="" href="ruleta.html"><span>🎯</span>Ruleta</a><a class="" href="perfil.html"><span>👤</span>Perfil</a>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
